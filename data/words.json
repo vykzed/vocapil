@@ -762,6 +762,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "culture and society"
+   },
+   {
+    "de": "die Tante",
+    "en": "aunt",
+    "example": "Meine Tante wohnt in Köln.",
+    "example_en": "My aunt lives in Cologne.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "der Onkel",
+    "en": "uncle",
+    "example": "Mein Onkel kocht gerne.",
+    "example_en": "My uncle likes to cook.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "der Apfel",
+    "en": "apple",
+    "example": "Ich esse jeden Tag einen Apfel.",
+    "example_en": "I eat an apple every day.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "der Verwandte",
+    "en": "relative",
+    "example": "Viele Verwandte kommen zum Geburtstag.",
+    "example_en": "Many relatives are coming to the birthday.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "besuchen",
+    "en": "to visit",
+    "example": "Am Wochenende besuchen wir unsere Großeltern.",
+    "example_en": "On the weekend we are visiting our grandparents.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "der Geburtstag",
+    "en": "birthday",
+    "example": "Wann hast du Geburtstag?",
+    "example_en": "When is your birthday?",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "die Beziehung",
+    "en": "relationship",
+    "example": "Sie führen eine glückliche Beziehung.",
+    "example_en": "They are in a happy relationship.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "unterstützen",
+    "en": "to support",
+    "example": "Gute Freunde unterstützen sich in schweren Zeiten.",
+    "example_en": "Good friends support each other in hard times.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "einerseits",
+    "en": "on the one hand",
+    "example": "Einerseits vermisse ich meine Familie.",
+    "example_en": "On the one hand, I miss my family.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "die Verbundenheit",
+    "en": "solidarity / closeness",
+    "example": "Die tiefe Verbundenheit der Familie war spürbar.",
+    "example_en": "The deep closeness of the family was palpable.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "vorwerfen",
+    "en": "to accuse / to reproach",
+    "example": "Man sollte einander nicht ständig Fehler vorwerfen.",
+    "example_en": "One should not constantly reproach each other for mistakes.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "family and friends"
+   },
+   {
+    "de": "versetzen",
+    "en": "to stand someone up / to transfer",
+    "example": "Es ist ärgerlich, wenn ein Freund einen versetzt.",
+    "example_en": "It is annoying when a friend stands you up.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "family and friends"
    }
   ]
  }
